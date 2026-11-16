@@ -29,6 +29,19 @@ Read `config/account.json` first; it is the source of truth.
 - Daily loss limit 3% ($300); personal stop for the day at 1.5%.
 - Every ticket has a stop and a target, and reward/risk of at least 1.5.
 
+## Schedule (user lives in Japan)
+
+The run fires about 20 minutes before 07:00 London time (16:00 JST in winter,
+15:00 in summer). The trading window is the London morning only:
+
+- Tickets are pending orders with an expiry of 21:30 JST (20:30 in summer).
+- **Everything flat by 22:00 JST** (21:00 in summer): positions closed and
+  pending orders cancelled, before US data and before the user sleeps. Say
+  this in every report. Targets must be reachable inside the window: keep
+  them within about 1 x hourly ATR x 3 of the entry.
+- If a restricted event falls inside the window, the flat-by time moves to
+  15 minutes before it.
+
 ## Steps
 
 1. `python3 scripts/market_data.py` for levels, calendar and headlines.
