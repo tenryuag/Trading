@@ -20,12 +20,12 @@
     "profitable_days_per_30d": 7
   },
   "personal_limits": {
-    "risk_pct_single_trade": 0.8,
-    "risk_pct_when_multiple": 0.4,
-    "max_trades_per_day": 2,
+    "risk_pct_single_trade": 0.4,
+    "max_trades_per_day": 1,
     "max_total_open_risk_pct": 0.8,
-    "stop_trading_day_loss_pct": 1.5,
-    "min_reward_risk": 1.5
+    "stop_trading_day_loss_pct": 0.8,
+    "min_reward_risk": 1.0
   },
-  "rules_verified": "2026-11-16, from search summaries of help.fundingpips.com (site blocks automated readers). Re-check in the FundingPips dashboard before relying on them."
+  "rules_verified": "2026-11-16, from search summaries of help.fundingpips.com (site blocks automated readers). Re-check in the FundingPips dashboard before relying on them.",
+  "strategy": "seguir el dia (backtest.py rule H): 17:00 JST, follow the move since 09:00 JST, SL 2 x hourly ATR, TP 1R, flat 13:00 London"
 }
