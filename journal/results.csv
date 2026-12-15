@@ -1,3 +1,4 @@
 date,side,lots,entry,exit,reason,pnl_usd,balance
 2026-12-14,checkpoint,,,,saldo informado por el usuario antes de operar,,9823
 2026-12-14,sell,0.02,3706,,mitad cerrada cerca de 3690 y resto cerrado a mano antes de las 22:00,38,9861
+2026-12-15,buy,0.02,,,cerrada a mano antes de las 22:00,-8,9853
