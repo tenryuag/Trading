@@ -3,3 +3,4 @@ date,side,lots,entry,exit,reason,pnl_usd,balance
 2026-12-14,sell,0.02,3706,,mitad cerrada cerca de 3690 y resto cerrado a mano antes de las 22:00,38,9861
 2026-12-15,buy,0.02,,,cerrada a mano antes de las 22:00,-8,9855
 2026-12-16,sell,0.02,,,objetivo alcanzado,61.94,9916.94
+2026-12-17,buy,,,,cerrada a mano,2.20,9919.14
