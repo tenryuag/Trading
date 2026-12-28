@@ -10,3 +10,4 @@ date,side,lots,entry,exit,reason,pnl_usd,balance
 2026-12-23,none,,,,sin senal: movimiento menor de 0.5 x ATR,0,10014.03
 2026-12-24,buy,0.01,,,cerrada con perdida (Nochebuena),-11.59,10002.44
 2026-12-25,none,,,,mercado cerrado por Navidad,0,10002.44
+2026-12-28,sell,0.02,,,cerrada a mano antes de las 22:00,6.90,10009.34
