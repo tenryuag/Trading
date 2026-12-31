@@ -13,3 +13,4 @@ date,side,lots,entry,exit,reason,pnl_usd,balance
 2026-12-28,sell,0.02,,,cerrada a mano antes de las 22:00,6.90,10009.34
 2026-12-29,buy,0.02,,,stop alcanzado,-44,9965
 2026-12-30,buy,0.02,,,stop alcanzado,-50,9915
+2026-12-31,buy,,,,cerrada a mano (Nochevieja),-8,9907
